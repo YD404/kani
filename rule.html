@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Noto+Sans+JP:wght@600&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="items/icon.ico" type="image/x-icon">
@@ -19,14 +18,6 @@
     </div> -->
     <header><!-- テンプレートを読み込む -->
         <div id="menu-container"></div>
-        <script>
-            // テンプレートを読み込み、#menu-containerに追加する
-            fetch('html/menu-template.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('menu-container').innerHTML = data;
-                });
-        </script>
     </header>
     <div class="content">
         <hr>
@@ -34,7 +25,7 @@
             <div class="title">
                 <h1>利用規約</h1>
                 <div class="main-text">
-                    <p ID="rule">禁止事項<br>
+                    <p id="rule">禁止事項<br>
                         1 コンテンツを利用した、下記の行為<br>
                         (1) 誹謗中傷・差別など、人を傷つける利用<br>
                         (2) 自殺や自傷行為を助長する表現<br>
@@ -61,32 +52,32 @@
             <div class="main-text">
                 <h1>つまりどういうコト...！？</h1>
                 <h5>利用規約をかみ砕くQ&A</h5>
-                <p id="Q">Q.どういう音声利用はしちゃだめなの？</p>
-                <p id="A">公序良俗に反する物や、犯罪への利用など、常識的に考えてアウトな事には使えません。<br>
+                <p class="qa-q">Q.どういう音声利用はしちゃだめなの？</p>
+                <p class="qa-a">公序良俗に反する物や、犯罪への利用など、常識的に考えてアウトな事には使えません。<br>
                     また、R-18やR-18Gコンテンツへの使用、R-18など卑わいな音声やR-18Gな音声の生成は禁止です。
                 </p>
-                <p id="Q">Q.クレジット表記は任意？</p>
-                <p id="A">必須です。<br>
+                <p class="qa-q">Q.クレジット表記は任意？</p>
+                <p class="qa-a">必須です。<br>
                     MYCOEIROINKを使う場合「COEIROINK：カニ娘」のような、COEIROINKの利用規約に則ったクレジット表記をしてください。COEIROINKの利用規約は<a
-                        href="https://coeiroink.com/terms" target="_blank">COIEROINK公式ホームページ</a>をご確認ください。<br>
+                        href="https://coeiroink.com/terms" target="_blank" rel="noopener">COIEROINK公式ホームページ</a>をご確認ください。<br>
                     MYCOEIROINKを使わない場合、「カニ娘」の名前を載せるなどの表記をしてください。
                 </p>
-                <p id="Q">Q.商用利用に使える？</p>
-                <p id="A">個人での範囲内なら、お使い頂けます。<br>
+                <p class="qa-q">Q.商用利用に使える？</p>
+                <p class="qa-a">個人での範囲内なら、お使い頂けます。<br>
                     例：動画の収益化、同人誌やグッズの頒布
                 </p>
-                <p id="Q">Q.動画以外で使える？</p>
-                <p id="A">個人での範囲内なら、お使い頂けます。<br>
+                <p class="qa-q">Q.動画以外で使える？</p>
+                <p class="qa-a">個人での範囲内なら、お使い頂けます。<br>
                     例：ゲームのキャラクターボイス
                 </p>
-                <p id="Q">Q.カニ娘の音声を、カニ娘以外のキャラクターに当てて使える？</p>
-                <p id="A">ご利用いただけます。<br>
+                <p class="qa-q">Q.カニ娘の音声を、カニ娘以外のキャラクターに当てて使える？</p>
+                <p class="qa-a">ご利用いただけます。<br>
                 ただし、利用する際のクレジット表記は忘れないようにしてください。</p>
-                <p id="Q">Q.カニ娘の音声を、高さや音質を加工して使える？</p>
-                <p id="A">ご利用いただけます。<br>
+                <p class="qa-q">Q.カニ娘の音声を、高さや音質を加工して使える？</p>
+                <p class="qa-a">ご利用いただけます。<br>
                 ただし、利用する際のクレジット表記は忘れないようにしてください。</p>
-                <p id="Q">Q.カニ娘の立ち絵を、カニ娘以外のキャラクターに当てて使える？</p>
-                <p id="A">カニ娘の声以外に当てて使うことはできません。<br>
+                <p class="qa-q">Q.カニ娘の立ち絵を、カニ娘以外のキャラクターに当てて使える？</p>
+                <p class="qa-a">カニ娘の声以外に当てて使うことはできません。<br>
                 </p>
                 <h5>※Q&Aは大雑把に書いています。利用規約を読んだ上でご利用ください。</h5>
             </div>
@@ -103,8 +94,8 @@
                 <h1>質問フォーム</h1>
             </div>
             <div class="main-text">
-                <p>正常に表示されない場合は<a href="https://forms.gle/V328pF9QeGXJczvQ9" target="_blank">こちら</a></p>
-                <div class="imgiPhone"></div><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSccYQKi_cYvBPJT-3Gd5HGPhmymuP3otPcmObG-Es2g7lM14g/viewform?embedded=true" width="90%" height="660" frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe></div>
+                <p>正常に表示されない場合は<a href="https://forms.gle/V328pF9QeGXJczvQ9" target="_blank" rel="noopener">こちら</a></p>
+                <div class="imgiPhone"></div><iframe loading="lazy" title="質問フォーム" src="https://docs.google.com/forms/d/e/1FAIpQLSccYQKi_cYvBPJT-3Gd5HGPhmymuP3otPcmObG-Es2g7lM14g/viewform?embedded=true" width="90%" height="660">読み込んでいます…</iframe></div>
             </div>
         </div>
         <div class="sidebar">
@@ -112,7 +103,7 @@
         </div>
     </div>
     <div id="footer-container"></div>
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 
 </html>
