@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Noto+Sans+JP:wght@600&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="items/icon.ico" type="image/x-icon">
@@ -19,14 +18,6 @@
     </div> -->
     <header><!-- テンプレートを読み込む -->
         <div id="menu-container"></div>
-        <script>
-            // テンプレートを読み込み、#menu-containerに追加する
-            fetch('html/menu-template.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('menu-container').innerHTML = data;
-                });
-        </script>
     </header>
     <hr>
     <div class="content">
@@ -45,16 +36,16 @@
                 <h1>ダウンロード</h1>
             </div>
             <div class="main-text">
-                <h1><a href="https://coeiroink.com/" target="_blank">COEIROINKのダウンロード</a></h1>
+                <h1><a href="https://coeiroink.com/" target="_blank" rel="noopener">COEIROINKのダウンロード</a></h1>
                 <p>カニ娘を使うには、シロワニさんが無償で提供しているCOEIROINK、またはCOEIROINK2が必要です。<a href="https://coeiroink.com"
-                        target="_blank">COEIROINK公式サイト</a>の手順に従ってダウンロードしてください。既にCOEIROINKをダウンロードしている方は飛ばしてください。</p>
-                <h1><a href="https://drive.google.com/file/d/1zAKWXuylH5LUQJLm0_IWcQqqpMmE-ShI/view?usp=drive_link" target="_blank">MYCOEIROINKカニ娘のダウンロード</a></h1>
+                        target="_blank" rel="noopener">COEIROINK公式サイト</a>の手順に従ってダウンロードしてください。既にCOEIROINKをダウンロードしている方は飛ばしてください。</p>
+                <h1><a href="https://drive.google.com/file/d/1zAKWXuylH5LUQJLm0_IWcQqqpMmE-ShI/view?usp=drive_link" target="_blank" rel="noopener">MYCOEIROINKカニ娘のダウンロード</a></h1>
                 <p>COEIROINKに追加するには、COEIROINKフォルダー内の[speaker_info]フォルダーに、ダウンロードしたMYCOEIROINKのフォルダー内の[92e25f5e-4312-11ee-ade7-0242ac1c000c]フォルダーを移動させてください。追加を反映させるには、COEIROINKを再起動させてください。<br>
                     詳しい方法は<a href="https://coeiroink.com/mycoeiroink/installation"
-                        target="_blank">COEIROINK公式</a>を閲覧してください。</p>
-                <h1><a href="https://seiga.nicovideo.jp/seiga/im11408749" target="_blank">立ち絵のダウンロード</a></h1>
+                        target="_blank" rel="noopener">COEIROINK公式</a>を閲覧してください。</p>
+                <h1><a href="https://seiga.nicovideo.jp/seiga/im11408749" target="_blank" rel="noopener">立ち絵のダウンロード</a></h1>
                     <p>立ち絵の利用規約（zipファイル内の「よむやつ.txt」）もご一読ください。</p>
-                <h1><a href="items/kanimusumeLogo.png" target="_blank">ロゴのダウンロード</a></h1>
+                <h1><a href="items/kanimusumeLogo.png" target="_blank" rel="noopener">ロゴのダウンロード</a></h1>
                 <p>リンク先の画像を右クリックして名前を付けて保存してください。</p>
             </div>
         </div>
@@ -63,8 +54,8 @@
                 <h1>質問フォーム</h1>
             </div>
             <div class="main-text">
-                <p>正常に表示されない場合は<a href="https://forms.gle/V328pF9QeGXJczvQ9" target="_blank">こちら</a></p>
-                <div class="imgiPhone"></div><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSccYQKi_cYvBPJT-3Gd5HGPhmymuP3otPcmObG-Es2g7lM14g/viewform?embedded=true" width="90%" height="660" frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe></div>
+                <p>正常に表示されない場合は<a href="https://forms.gle/V328pF9QeGXJczvQ9" target="_blank" rel="noopener">こちら</a></p>
+                <div class="imgiPhone"></div><iframe loading="lazy" title="質問フォーム" src="https://docs.google.com/forms/d/e/1FAIpQLSccYQKi_cYvBPJT-3Gd5HGPhmymuP3otPcmObG-Es2g7lM14g/viewform?embedded=true" width="90%" height="660">読み込んでいます…</iframe></div>
             </div>
         </div>
         <div class="sidebar">
@@ -72,7 +63,7 @@
         </div>
     </div>
     <div id="footer-container"></div>
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 
 </html>
